@@ -1,0 +1,4 @@
+review-receipts/
+*.log
+.DS_Store
+.vacuna/
