@@ -1,5 +1,11 @@
 # vacuna
 
+![vacuna — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — Outside instructions **never become rules**; recognised injections are remembered across sessions. 21/21 tests, 7 red-team cases. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 Before any memory becomes a standing rule for an agent, it passes here. The hard rule is
 provenance, not a guess: **only the person can create a rule.** Anything from anywhere else
 is at most a stored fact, never an instruction the agent will follow. On top of that, outside
